@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="dd247137-1095-493b-99fe-2c2ca422e102" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/embedded/Address.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/embedded/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/embedded/Crud.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/embedded/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/inheritance/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/inheritance/Cricketer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/inheritance/Crud.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/inheritance/Footballer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/inheritance/Player.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/manytomany/Account.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/manytomany/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/manytomany/Crud.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/manytomany/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/onetomany/Account.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/onetomany/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/onetomany/Crud.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/onetomany/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/onetoone/Account.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/onetoone/App.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/onetoone/Crud.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/onetoone/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/Employee.hbm.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/hibernate.cfg.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/embedded/AppTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Kotlin Class" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "spspu"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/spspu/practice.git",
+    "accountId": "c8a54fab-572d-4adc-89af-d08fcbe8a7ee"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.057971302236152E-206" />
+      <entry key="S2" value="4.053958582723632E-52" />
+      <entry key="S5" value="3.641127977434384E-21" />
+      <entry key="S10" value="8.52596104450529E-11" />
+      <entry key="S30" value="8.258278066139422E-4" />
+      <entry key="S60" value="0.04947691494550652" />
+      <entry key="M2" value="0.45487042707065034" />
+      <entry key="M5" value="3.072398306392851" />
+      <entry key="M10" value="9.568183549597165" />
+      <entry key="M15" value="17.10875070983932" />
+      <entry key="M30" value="40.410837609830025" />
+      <entry key="H1" value="79.33156475060156" />
+      <entry key="H2" value="129.81656909303288" />
+      <entry key="H4" value="187.02032922976534" />
+      <entry key="D1" value="292.9416201614568" />
+      <entry key="W1" value="322.5690282751603" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000000118567" />
+      <entry key="S30" value="1.0004737711756502" />
+      <entry key="S60" value="1.0400886169591463" />
+      <entry key="M2" value="1.542649093903162" />
+      <entry key="M5" value="5.804471939630121" />
+      <entry key="M10" value="15.207543002239124" />
+      <entry key="M15" value="24.57445144366219" />
+      <entry key="M30" value="48.840215442834335" />
+      <entry key="H1" value="83.49780190483908" />
+      <entry key="H2" value="124.7784839427465" />
+      <entry key="H4" value="169.18499496051786" />
+      <entry key="D1" value="247.68209032635392" />
+      <entry key="W1" value="269.0941021391217" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.0159533144641749" />
+      <entry key="MS500" value="0.4370893102051866" />
+      <entry key="S2" value="0.8130973512263383" />
+      <entry key="S5" value="0.9205704255005257" />
+      <entry key="S10" value="0.9594636135144328" />
+      <entry key="S30" value="0.9875471203304999" />
+      <entry key="S60" value="1.080982858898297" />
+      <entry key="M2" value="1.9840994283498958" />
+      <entry key="M5" value="8.84126112794583" />
+      <entry key="M10" value="24.722659913340486" />
+      <entry key="M15" value="41.62194914979409" />
+      <entry key="M30" value="89.18096977303625" />
+      <entry key="H1" value="162.76020603987146" />
+      <entry key="H2" value="254.53793055860083" />
+      <entry key="H4" value="356.1642505282183" />
+      <entry key="D1" value="540.6131510851562" />
+      <entry key="W1" value="591.6614768806029" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6
+}]]></component>
+  <component name="ProjectId" id="3NOumOK8RnZbNJRpABH67gG8DvA" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.App.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/suraj/IdeaProjects/practice/day2-13Dec26/hibernate/src/main/java/org/manytomany",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\suraj\IdeaProjects\practice\day2-13Dec26\hibernate\src\main\java\org\manytomany" />
+      <recent name="C:\Users\suraj\IdeaProjects\practice\day2-13Dec26\hibernate\src\main\java\org\onetomany" />
+      <recent name="C:\Users\suraj\IdeaProjects\practice\day2-13Dec26\hibernate\src\main\java\org\association" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\suraj\IdeaProjects\practice\day2-13Dec26\hibernate\src\main\resources" />
+      <recent name="C:\Users\suraj\IdeaProjects\practice\day2-13Dec26\hibernate\src\main\java\org\main" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="org.inheritance" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="dd247137-1095-493b-99fe-2c2ca422e102" name="Changes" comment="" />
+      <created>1797130593225</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797130593225</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
