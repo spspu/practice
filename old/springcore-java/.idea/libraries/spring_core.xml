@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="spring-core">
+    <CLASSES>
+      <root url="file://$USER_HOME$/Desktop/software/jar/spring-core" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <jarDirectory url="file://$USER_HOME$/Desktop/software/jar/spring-core" recursive="false" />
+  </library>
+</component>

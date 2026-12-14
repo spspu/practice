@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:util="http://www.springframework.org/schema/util" xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util.xsd">
+
+    <!-- bean definitions here -->
+
+    <bean id="acc1" class="com.bean.Account">
+        <property name="accNo" value="25295729"/>
+        <property name="bankName" value="boi"/>
+    </bean>
+    <bean id="acc2" class="com.bean.Account">
+        <property name="accNo" value="25295729"/>
+        <property name="bankName" value="boi"/>
+    </bean>
+
+    <bean id="emp" class="com.bean.Employee">
+        <property name="map">
+            <map>
+                <entry key="suraj" value-ref="acc1"/>
+                <entry key="rahul" value-ref="acc2"/>
+            </map>
+        </property>
+    </bean>
+
+</beans>
