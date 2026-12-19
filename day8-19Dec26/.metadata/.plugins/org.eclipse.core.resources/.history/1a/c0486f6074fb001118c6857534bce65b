@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: ApiGateway
+server:
+  port: 2222
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/
+    register-with-eureka: true
+    fetch-registry: true

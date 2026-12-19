@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="32d6e16b-debd-4430-b992-ba741254abbe" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/src/main/java/deadlock/Launch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/src/main/java/deadlock/Table.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/src/main/java/race/Launch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/src/main/java/race/Table.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/src/main/java/synchronization/block/Launch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/src/main/java/synchronization/block/Printer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/src/main/java/synchronization/block/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/src/main/java/synchronization/method/Launch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/src/main/java/synchronization/method/Printer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/src/main/java/synchronization/method/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../day4-15Dec26/j2se/src/test/java/deadlock/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/src/main/java/hiberimpl/Crud.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/src/main/java/hiberimpl/Crud1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/src/main/java/hiberimpl/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/src/main/java/hiberimpl/Launch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/src/main/java/jpaimpl/Crud.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/src/main/java/jpaimpl/Crud1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/src/main/java/jpaimpl/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/src/main/java/jpaimpl/Launch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/src/main/resources/META-INF/persistence.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/src/main/resources/hibernate.cfg.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../hibernate/src/test/java/jpaimpl/AppTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../j2se/src/main/java/conversion/Launch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../j2se/src/main/java/deepcopy/Address.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../j2se/src/main/java/deepcopy/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../j2se/src/main/java/deepcopy/Launch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../j2se/src/main/java/shallowcopy/Address.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../j2se/src/main/java/shallowcopy/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../j2se/src/main/java/shallowcopy/Launch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/classpathxmlac/Alto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/classpathxmlac/Bmw.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/classpathxmlac/Car.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/classpathxmlac/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/classpathxmlac/Launch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/classpathxmlac/Thar.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/xmlbeanfactory/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/xmlbeanfactory/Launch.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/beans.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/main/AppTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "spspu"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/spspu/practice.git",
+    "accountId": "c8a54fab-572d-4adc-89af-d08fcbe8a7ee"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="3.549737591114038E-4" />
+      <entry key="MS500" value="0.20419224777750566" />
+      <entry key="S2" value="0.6722187122112427" />
+      <entry key="S5" value="0.8575189829093296" />
+      <entry key="S10" value="1.0065041914610782" />
+      <entry key="S30" value="2.1152398454117822" />
+      <entry key="S60" value="3.7597796272850412" />
+      <entry key="M2" value="6.285224458883066" />
+      <entry key="M5" value="14.450848307177333" />
+      <entry key="M10" value="29.469398132521384" />
+      <entry key="M15" value="44.373552035666265" />
+      <entry key="M30" value="85.86897841877236" />
+      <entry key="H1" value="150.38138048159624" />
+      <entry key="H2" value="225.5250439058702" />
+      <entry key="H4" value="289.6928977137278" />
+      <entry key="D1" value="367.6824026939008" />
+      <entry key="W1" value="384.15083215202066" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.000004513052721" />
+      <entry key="S5" value="1.0073928759158268" />
+      <entry key="S10" value="1.0993670334609815" />
+      <entry key="S30" value="1.8143576315410952" />
+      <entry key="S60" value="2.526549290256817" />
+      <entry key="M2" value="3.209867423124733" />
+      <entry key="M5" value="5.524906973667684" />
+      <entry key="M10" value="11.25328191428897" />
+      <entry key="M15" value="17.61490472580549" />
+      <entry key="M30" value="36.243277882346426" />
+      <entry key="H1" value="65.39623266266281" />
+      <entry key="H2" value="99.06528733291796" />
+      <entry key="H4" value="127.68425147947691" />
+      <entry key="D1" value="162.40432394119773" />
+      <entry key="W1" value="169.73226520501225" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="4.808752230363778E-4" />
+      <entry key="MS500" value="0.36452650493305383" />
+      <entry key="S2" value="1.3043999256818946" />
+      <entry key="S5" value="1.694103918948736" />
+      <entry key="S10" value="1.9925848106540411" />
+      <entry key="S30" value="3.804836516765471" />
+      <entry key="S60" value="6.168585317632324" />
+      <entry key="M2" value="9.398114609874717" />
+      <entry key="M5" value="19.880630798838208" />
+      <entry key="M10" value="40.61845297105319" />
+      <entry key="M15" value="61.88026899858319" />
+      <entry key="M30" value="122.00362085727099" />
+      <entry key="H1" value="215.68257029768307" />
+      <entry key="H2" value="324.5205305579041" />
+      <entry key="H4" value="417.33313174365713" />
+      <entry key="D1" value="530.0775938397742" />
+      <entry key="W1" value="553.881739206076" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3NYSwnaw6cYPp3jomuhhI6CJ1I5" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Launch.executor": "Run",
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/suraj/IdeaProjects/practice/day5-16Dec26/spring/src/main/java/classpathxmlac1",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.2"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\suraj\IdeaProjects\practice\day5-16Dec26\spring\src\main\java\classpathxmlac1" />
+      <recent name="C:\Users\suraj\IdeaProjects\practice\day5-16Dec26\spring\src\main\java" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="32d6e16b-debd-4430-b992-ba741254abbe" name="Changes" comment="" />
+      <created>1797422749183</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797422749183</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

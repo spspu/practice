@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:util="http://www.springframework.org/schema/util"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd http://www.springframework.org/schema/util https://www.springframework.org/schema/util/spring-util.xsd">
+
+    <bean id="alto" class="classpathxmlac.Alto">
+        <property name="price" value="20000"/>
+        <property name="color" value="blue"/>
+    </bean>
+    <bean id="bmw" class="classpathxmlac.Bmw">
+        <property name="price" value="40000"/>
+        <property name="color" value="red"/>
+    </bean>
+    <bean id="thar" class="classpathxmlac.Thar">
+        <property name="price" value="60000"/>
+        <property name="color" value="yellow"/>
+    </bean>
+    <bean id="emp" class="classpathxmlac.Employee">
+        <property name="cars">
+            <list>
+                <ref bean="alto"/>
+                <ref bean="bmw"/>
+                <ref bean="thar"/>
+            </list>
+        </property>
+    </bean>
+</beans>

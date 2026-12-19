@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: ConfigServer
+  cloud:
+    config:
+      server:
+        credhub:
+          url: https://github.com/spspu/configproperties
+server:
+  port: 2222

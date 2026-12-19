@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: welcome
+  config:
+    import: configserver:http://localhost:2222/

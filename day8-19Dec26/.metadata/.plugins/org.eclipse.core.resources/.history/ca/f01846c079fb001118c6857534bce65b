@@ -1,0 +1,2 @@
+spring.application.name=greet-service
+spring.config.import=http://localhost:2222/
