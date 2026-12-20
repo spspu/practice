@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="5fa07c46-cfe2-4698-85ff-3d53351b3573" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/servlet/MyServlet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/WEB-INF/web.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/index.jsp" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/webapp/views/welcome.jsp" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "spspu"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/spspu/practice.git",
+    "accountId": "c8a54fab-572d-4adc-89af-d08fcbe8a7ee"
+  }
+}]]></component>
+  <component name="LogFilters">
+    <option name="FILTER_ERRORS" value="false" />
+    <option name="FILTER_WARNINGS" value="false" />
+    <option name="FILTER_INFO" value="true" />
+    <option name="FILTER_DEBUG" value="true" />
+    <option name="CUSTOM_FILTER" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000263835824985" />
+      <entry key="MS500" value="1.1214183805651614" />
+      <entry key="S2" value="1.6374481624420296" />
+      <entry key="S5" value="2.1109710851609105" />
+      <entry key="S10" value="2.522606256768296" />
+      <entry key="S30" value="3.2379831173119316" />
+      <entry key="S60" value="3.703971713220501" />
+      <entry key="M2" value="4.154221426842937" />
+      <entry key="M5" value="4.5904446189924535" />
+      <entry key="M10" value="4.7807313810786445" />
+      <entry key="M15" value="4.859268102503568" />
+      <entry key="M30" value="5.254504367261731" />
+      <entry key="H1" value="6.95490447568822" />
+      <entry key="H2" value="9.871747241409109" />
+      <entry key="H4" value="12.651482542462052" />
+      <entry key="D1" value="16.133643391359357" />
+      <entry key="W1" value="16.872240140445918" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="2.698314596595274E-27" />
+      <entry key="MS500" value="4.855327359298488E-6" />
+      <entry key="S2" value="0.046941247716904035" />
+      <entry key="S5" value="0.2941858986524689" />
+      <entry key="S10" value="0.5423890657567396" />
+      <entry key="S30" value="0.815524429810384" />
+      <entry key="S60" value="0.9030639123619014" />
+      <entry key="M2" value="0.9502967496323986" />
+      <entry key="M5" value="0.9798141325693318" />
+      <entry key="M10" value="0.9900456411108932" />
+      <entry key="M15" value="1.000099452298499" />
+      <entry key="M30" value="1.2453055775797193" />
+      <entry key="H1" value="2.494350600614951" />
+      <entry key="H2" value="4.66851673025424" />
+      <entry key="H4" value="6.746241946668287" />
+      <entry key="D1" value="9.351560620132098" />
+      <entry key="W1" value="9.904371523715298" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9138562382053635" />
+      <entry key="MS500" value="1.1020528940317527" />
+      <entry key="S2" value="1.6561402620487267" />
+      <entry key="S5" value="2.3370636603758914" />
+      <entry key="S10" value="2.999563218947907" />
+      <entry key="S30" value="4.019506015513503" />
+      <entry key="S60" value="4.5879983438725445" />
+      <entry key="M2" value="5.094432693137902" />
+      <entry key="M5" value="5.566078263953643" />
+      <entry key="M10" value="5.768660564589242" />
+      <entry key="M15" value="5.857933346068539" />
+      <entry key="M30" value="6.498772762867675" />
+      <entry key="H1" value="9.447916457885105" />
+      <entry key="H2" value="14.538880099390601" />
+      <entry key="H4" value="19.39669093618365" />
+      <entry key="D1" value="25.4849603351867" />
+      <entry key="W1" value="26.77657468807882" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3Nimsu0EW7GVAJflV6NTsFiBM3c" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven. [org.apache.maven.plugins:maven-archetype-plugin:RELEASE:generate].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Smart Tomcat.Unnamed.executor": "Run",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/suraj/IdeaProjects/practice/day9-20Dec26/web/src/main/webapp/views",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.externalResources"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\suraj\IdeaProjects\practice\day9-20Dec26\web\src\main\webapp\views" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Unnamed" type="com.poratu.idea.plugins.tomcat" nameIsGenerated="true">
+      <predefined_log_file enabled="true" id="Tomcat Localhost Log" />
+      <predefined_log_file enabled="true" id="Tomcat Access Log" />
+      <predefined_log_file id="Tomcat Catalina Log" />
+      <predefined_log_file id="Tomcat Manager Log" />
+      <predefined_log_file id="Tomcat Host Manager Log" />
+      <option name="catalinaBase" value="C:\Users\suraj\.SmartTomcat\web\web" />
+      <option name="contextPath" value="/web" />
+      <option name="docBase" value="$PROJECT_DIR$/src/main/webapp" />
+      <option name="extraClassPath" value="" />
+      <option name="tomcatInfo">
+        <TomcatInfo>
+          <option name="name" value="Apache Tomcat/11.0.30" />
+          <option name="path" value="$MAVEN_REPOSITORY$/org/apache/tomcat/embed/tomcat-embed-core/11.0.30/apache-tomcat-11.0.30" />
+          <option name="version" value="11.0.30.0" />
+        </TomcatInfo>
+      </option>
+      <option name="vmOptions" value="" />
+      <module name="web" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="5fa07c46-cfe2-4698-85ff-3d53351b3573" name="Changes" comment="" />
+      <created>1797738471465</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797738471465</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
