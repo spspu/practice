@@ -1,3 +1,5 @@
-2026/12/19-17:23:56.558 620 Reusing MANIFEST C:\Users\suraj\sts-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Site Characteristics Database/MANIFEST-000001
-2026/12/19-17:23:56.558 620 Recovering log #3
-2026/12/19-17:23:56.559 620 Reusing old log C:\Users\suraj\sts-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Site Characteristics Database/000003.log 
+2026/12/23-15:41:24.530 6870 Recovering log #6
+2026/12/23-15:41:24.530 6870 Level-0 table #8: started
+2026/12/23-15:41:24.533 6870 Level-0 table #8: 162 bytes OK
+2026/12/23-15:41:24.542 6870 Delete type=0 #6
+2026/12/23-15:41:24.542 6870 Delete type=3 #5

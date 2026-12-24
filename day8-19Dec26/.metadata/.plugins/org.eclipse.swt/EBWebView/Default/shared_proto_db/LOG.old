@@ -1,3 +1,5 @@
-2026/12/19-17:23:56.577 620 Reusing MANIFEST C:\Users\suraj\sts-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
-2026/12/19-17:23:56.578 620 Recovering log #3
-2026/12/19-17:23:56.578 620 Reusing old log C:\Users\suraj\sts-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/000003.log 
+2026/12/23-15:41:24.567 9acc Recovering log #7
+2026/12/23-15:41:24.567 9acc Level-0 table #9: started
+2026/12/23-15:41:24.567 9acc Level-0 table #9: 0 bytes OK
+2026/12/23-15:41:24.573 9acc Delete type=0 #7
+2026/12/23-15:41:24.574 9acc Delete type=3 #5
